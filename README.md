@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cox Communications is a leading American telecommunications provider offering broadband internet, cable TV, and phone services for residential and business customers. Cox provides REST APIs for account management, service configuration, network diagnostics, and customer portal integrations across its broadband, cable television, and voice service platforms.
+Cox Communications is a major American telecommunications and media company providing broadband internet, cable television, phone services, and business solutions. Its public APIs enable account management, service configuration, network diagnostics, and integration with customer portals for both residential and business customers, supporting broadband, TV, voice, and cloud connectivity offerings.
 
 **Areas:** Telecommunications · Broadband · Cable TV · Internet · Phone · Account Management · Network Diagnostics
 
@@ -114,21 +114,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.cox.com)
 - [Documentation](https://www.cox.com/business/support/home.html)
 - [Pricing](https://www.cox.com/business/pricing.html)
+- [Support](https://www.cox.com/residential/support/tv.html)
 - [Blog](https://newsroom.cox.com/home)
+- [Security](https://www.cox.com/aboutus/policies/cox-security-responsible-disclosure-policy.html)
+- [Privacy policy](https://www.cox.com/residential/support/billing-and-payment/articles/privacy.html)
 - [Status](https://statusgator.com/services/cox-communications)
 
 ## API Evangelist rating
 
-**Kin Score 14.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 15.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
+| Discoverability | 78.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
 **Agent readiness 0.6** — human-only
 
@@ -153,6 +156,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 10.0** — Telecommunications
 
